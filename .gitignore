@@ -1,0 +1,12 @@
+# Rust build output
+target/
+**/target/
+
+# Compiled binaries and debug files
+*.exe
+*.pdb
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
