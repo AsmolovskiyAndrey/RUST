@@ -5,6 +5,7 @@ fn main() {
      */
     let symbol: char = 'A';
     println!("{}", symbol);
+    println!("{}", symbol);
 
     let bool1: bool = true;
     let bool2: bool = false;
